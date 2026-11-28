@@ -1,0 +1,98 @@
+# Continuous integration: every pull request (and every merge to main) is built and tested automatically.
+# A red X on a pull request means something is broken; fix it before merging.
+#
+# Reading this file: "on" says WHEN it runs, each entry under "jobs" is a separate machine that runs
+# its "steps" top to bottom, and a step that fails stops that job.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Least privilege: these jobs only need to read the code.
+permissions:
+  contents: read
+
+# A newer push to the same branch cancels the older, now pointless, run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  api:
+    name: API tests (Python + PostgreSQL)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # A real, empty PostgreSQL for the tests. The tests create their own throw-away database in it.
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: "5432"
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      # Only used inside this throw-away test run. It protects nothing.
+      JWT_SECRET: ci-only-secret-ci-only-secret-ci-only-0123
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: apps/api/requirements*.txt
+      - name: Install dependencies
+        run: pip install -r apps/api/requirements-dev.txt
+      - name: Run the tests
+        working-directory: apps/api
+        run: python -m pytest
+      - name: Check Python packages for known vulnerabilities
+        run: |
+          pip install pip-audit
+          pip-audit -r apps/api/requirements.txt
+
+  web:
+    name: Web tests and build (React + TypeScript)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Install dependencies (exactly what package-lock.json says)
+        run: npm ci
+      - name: Run the tests
+        run: npm test
+      - name: Type-check and build
+        run: npm run build
+      - name: Check npm packages for known vulnerabilities (high or worse fails)
+        run: npm audit --audit-level=high
+
+  docker:
+    name: Docker images and compose file
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: The API image builds
+        run: docker build --tag datalager-api:ci apps/api
+      - name: The compose file is valid
+        run: |
+          cp .env.example .env
+          docker compose config --quiet

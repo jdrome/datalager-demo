@@ -1,0 +1,15 @@
+# Keep real data, secrets and clutter out of every Docker build.
+.git
+.github
+.env
+.env.*
+!.env.example
+data
+**/node_modules
+**/dist
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.venv
+.DS_Store
+docs

@@ -1,0 +1,284 @@
+Parent,Task type,Assignment group,Short description,Created,Work notes,Approval,State
+CHG9000001,Approval,Infrastructure,Approval for CHG9000001,2025-11-03 22:13:22,,Approved,Approved
+CHG9000001,Approval,Change Advisory Board,Approval for CHG9000001,2025-11-05 01:13:22,,Approved,Approved
+CHG9000002,Approval,Network Operations,Approval for CHG9000002,2025-11-07 12:24:33,,Approved,Approved
+CHG9000002,Approval,Change Advisory Board,Approval for CHG9000002,2025-11-06 06:24:33,,Approved,Approved
+CHG9000003,Approval,ERP Support,Approval for CHG9000003,2025-11-10 21:42:00,,Approved,Approved
+CHG9000003,Approval,Change Advisory Board,Approval for CHG9000003,2025-11-10 13:42:00,,Approved,Approved
+CHG9000004,Approval,Security Operations,Approval for CHG9000004,2025-11-14 17:05:41,,Approved,Approved
+CHG9000005,Approval,Database Administration,Approval for CHG9000005,2025-11-19 05:25:17,,Approved,Approved
+CHG9000006,Approval,Application Support,Approval for CHG9000006,2025-11-18 21:23:15,,Approved,Approved
+CHG9000006,Approval,Change Advisory Board,Approval for CHG9000006,2025-11-19 04:23:15,,Approved,Approved
+CHG9000007,Approval,Application Support,Approval for CHG9000007,2025-11-21 14:13:14,,Approved,Approved
+CHG9000008,Approval,End User Computing,Approval for CHG9000008,2025-11-28 09:19:37,,Approved,Approved
+CHG9000008,Approval,Change Advisory Board,Approval for CHG9000008,2025-11-27 19:19:37,,Approved,Approved
+CHG9000009,Approval,Database Administration,Approval for CHG9000009,2025-11-28 16:42:57,,Approved,Approved
+CHG9000009,Approval,Change Advisory Board,Approval for CHG9000009,2025-11-29 04:42:57,,Approved,Approved
+CHG9000010,Approval,Network Operations,Approval for CHG9000010,2025-11-29 13:07:25,,Approved,Approved
+CHG9000011,Approval,Application Support,Approval for CHG9000011,2025-11-29 16:06:33,,Rejected,Rejected
+CHG9000011,Approval,Change Advisory Board,Approval for CHG9000011,2025-11-30 11:06:33,,Rejected,Rejected
+CHG9000012,Approval,Network Operations,Approval for CHG9000012,2025-11-30 08:45:16,,Approved,Approved
+CHG9000012,Approval,Change Advisory Board,Approval for CHG9000012,2025-11-30 17:45:16,,Approved,Approved
+CHG9000013,Approval,Infrastructure,Approval for CHG9000013,2025-12-03 03:10:09,,Approved,Approved
+CHG9000013,Approval,Change Advisory Board,Approval for CHG9000013,2025-12-04 02:10:09,,Approved,Approved
+CHG9000014,Approval,Network Operations,Approval for CHG9000014,2025-12-05 04:15:30,,Approved,Approved
+CHG9000014,Approval,Change Advisory Board,Approval for CHG9000014,2025-12-04 01:15:30,,Approved,Approved
+CHG9000015,Approval,Application Support,Approval for CHG9000015,2025-12-04 17:05:31,,Approved,Approved
+CHG9000015,Approval,Change Advisory Board,Approval for CHG9000015,2025-12-05 05:05:31,,Approved,Approved
+CHG9000016,Approval,ERP Support,Approval for CHG9000016,2025-12-09 05:50:57,,Approved,Approved
+CHG9000016,Approval,Change Advisory Board,Approval for CHG9000016,2025-12-08 12:50:57,,Approved,Approved
+CHG9000017,Approval,Application Support,Approval for CHG9000017,2025-12-09 14:33:30,,Approved,Approved
+CHG9000017,Approval,Change Advisory Board,Approval for CHG9000017,2025-12-09 17:33:30,,Approved,Approved
+CHG9000018,Approval,Infrastructure,Approval for CHG9000018,2025-12-10 01:28:55,,Approved,Approved
+CHG9000018,Approval,Change Advisory Board,Approval for CHG9000018,2025-12-09 11:28:55,,Approved,Approved
+CHG9000019,Approval,Network Operations,Approval for CHG9000019,2025-12-11 12:58:45,,Approved,Approved
+CHG9000020,Approval,End User Computing,Approval for CHG9000020,2025-12-13 07:22:34,,Approved,Approved
+CHG9000020,Approval,Change Advisory Board,Approval for CHG9000020,2025-12-13 08:22:34,,Approved,Approved
+CHG9000021,Approval,ERP Support,Approval for CHG9000021,2025-12-15 13:27:01,,Approved,Approved
+CHG9000022,Approval,End User Computing,Approval for CHG9000022,2025-12-17 23:53:59,,Approved,Approved
+CHG9000023,Approval,ERP Support,Approval for CHG9000023,2025-12-16 14:17:12,,Approved,Approved
+CHG9000024,Approval,Database Administration,Approval for CHG9000024,2025-12-23 13:58:24,,Approved,Approved
+CHG9000024,Approval,Change Advisory Board,Approval for CHG9000024,2025-12-23 07:58:24,,Approved,Approved
+CHG9000025,Approval,ERP Support,Approval for CHG9000025,2025-12-24 09:43:20,,Approved,Approved
+CHG9000025,Approval,Change Advisory Board,Approval for CHG9000025,2025-12-25 05:43:20,,Approved,Approved
+CHG9000026,Approval,End User Computing,Approval for CHG9000026,2025-12-25 19:59:56,,Approved,Approved
+CHG9000027,Approval,Database Administration,Approval for CHG9000027,2025-12-26 01:16:14,,Approved,Approved
+CHG9000027,Approval,Change Advisory Board,Approval for CHG9000027,2025-12-26 13:16:14,,Approved,Approved
+CHG9000028,Approval,End User Computing,Approval for CHG9000028,2025-12-25 13:55:07,,Approved,Approved
+CHG9000028,Approval,Change Advisory Board,Approval for CHG9000028,2025-12-25 19:55:07,,Approved,Approved
+CHG9000029,Approval,Infrastructure,Approval for CHG9000029,2025-12-31 08:39:50,,Approved,Approved
+CHG9000029,Approval,Change Advisory Board,Approval for CHG9000029,2025-12-31 07:39:50,,Approved,Approved
+CHG9000030,Approval,End User Computing,Approval for CHG9000030,2026-01-02 07:50:19,,Approved,Approved
+CHG9000031,Approval,End User Computing,Approval for CHG9000031,2026-01-02 20:36:20,,Approved,Approved
+CHG9000031,Approval,Change Advisory Board,Approval for CHG9000031,2026-01-02 01:36:20,,Approved,Approved
+CHG9000032,Approval,Infrastructure,Approval for CHG9000032,2026-01-03 06:25:31,,Approved,Approved
+CHG9000032,Approval,Change Advisory Board,Approval for CHG9000032,2026-01-03 05:25:31,,Approved,Approved
+CHG9000033,Approval,Network Operations,Approval for CHG9000033,2026-01-06 14:22:14,,Approved,Approved
+CHG9000034,Approval,Network Operations,Approval for CHG9000034,2026-01-07 08:32:34,,Approved,Approved
+CHG9000034,Approval,Change Advisory Board,Approval for CHG9000034,2026-01-06 20:32:34,,Approved,Approved
+CHG9000035,Approval,ERP Support,Approval for CHG9000035,2026-01-08 13:53:35,,Approved,Approved
+CHG9000036,Approval,Network Operations,Approval for CHG9000036,2026-01-10 09:08:19,,Approved,Approved
+CHG9000036,Approval,Change Advisory Board,Approval for CHG9000036,2026-01-10 07:08:19,,Approved,Approved
+CHG9000037,Approval,ERP Support,Approval for CHG9000037,2026-01-11 00:54:20,,Approved,Approved
+CHG9000037,Approval,Change Advisory Board,Approval for CHG9000037,2026-01-10 13:54:20,,Approved,Approved
+CHG9000038,Approval,Infrastructure,Approval for CHG9000038,2026-01-12 11:05:59,,Approved,Approved
+CHG9000039,Approval,Infrastructure,Approval for CHG9000039,2026-01-15 19:05:00,,Approved,Approved
+CHG9000040,Approval,Infrastructure,Approval for CHG9000040,2026-01-20 13:53:10,,Approved,Approved
+CHG9000040,Approval,Change Advisory Board,Approval for CHG9000040,2026-01-21 12:53:10,,Approved,Approved
+CHG9000041,Approval,Application Support,Approval for CHG9000041,2026-01-21 04:47:09,,Approved,Approved
+CHG9000041,Approval,Change Advisory Board,Approval for CHG9000041,2026-01-21 20:47:09,,Approved,Approved
+CHG9000042,Approval,ERP Support,Approval for CHG9000042,2026-01-22 16:17:27,,Approved,Approved
+CHG9000042,Approval,Change Advisory Board,Approval for CHG9000042,2026-01-23 02:17:27,,Approved,Approved
+CHG9000043,Approval,Infrastructure,Approval for CHG9000043,2026-01-23 03:02:40,,Approved,Approved
+CHG9000043,Approval,Change Advisory Board,Approval for CHG9000043,2026-01-22 22:02:40,,Approved,Approved
+CHG9000044,Approval,Network Operations,Approval for CHG9000044,2026-02-04 18:13:39,,Rejected,Rejected
+CHG9000045,Approval,End User Computing,Approval for CHG9000045,2026-02-08 10:19:54,,Approved,Approved
+CHG9000045,Approval,Change Advisory Board,Approval for CHG9000045,2026-02-07 05:19:54,,Approved,Approved
+CHG9000046,Approval,Network Operations,Approval for CHG9000046,2026-02-11 10:47:15,,Approved,Approved
+CHG9000047,Approval,Network Operations,Approval for CHG9000047,2026-02-11 21:04:05,,Approved,Approved
+CHG9000047,Approval,Change Advisory Board,Approval for CHG9000047,2026-02-10 22:04:05,,Approved,Approved
+CHG9000048,Approval,Infrastructure,Approval for CHG9000048,2026-02-10 16:40:41,,Approved,Approved
+CHG9000048,Approval,Change Advisory Board,Approval for CHG9000048,2026-02-12 11:40:41,,Approved,Approved
+CHG9000049,Approval,End User Computing,Approval for CHG9000049,2026-02-12 00:18:13,,Approved,Approved
+CHG9000049,Approval,Change Advisory Board,Approval for CHG9000049,2026-02-12 03:18:13,,Approved,Approved
+CHG9000050,Approval,End User Computing,Approval for CHG9000050,2026-02-14 22:06:01,,Approved,Approved
+CHG9000050,Approval,Change Advisory Board,Approval for CHG9000050,2026-02-16 08:06:01,,Approved,Approved
+CHG9000051,Approval,Network Operations,Approval for CHG9000051,2026-02-16 16:45:51,,Approved,Approved
+CHG9000052,Approval,Security Operations,Approval for CHG9000052,2026-02-17 06:21:41,,Approved,Approved
+CHG9000052,Approval,Change Advisory Board,Approval for CHG9000052,2026-02-17 08:21:41,,Approved,Approved
+CHG9000053,Approval,Application Support,Approval for CHG9000053,2026-02-25 19:17:19,,Approved,Approved
+CHG9000053,Approval,Change Advisory Board,Approval for CHG9000053,2026-02-26 08:17:19,,Approved,Approved
+CHG9000054,Approval,Infrastructure,Approval for CHG9000054,2026-02-27 13:54:39,,Approved,Approved
+CHG9000054,Approval,Change Advisory Board,Approval for CHG9000054,2026-02-27 17:54:39,,Approved,Approved
+CHG9000055,Approval,Network Operations,Approval for CHG9000055,2026-03-01 03:55:29,,Approved,Approved
+CHG9000055,Approval,Change Advisory Board,Approval for CHG9000055,2026-02-28 16:55:29,,Approved,Approved
+CHG9000056,Approval,End User Computing,Approval for CHG9000056,2026-03-06 08:55:00,,Approved,Approved
+CHG9000056,Approval,Change Advisory Board,Approval for CHG9000056,2026-03-06 01:55:00,,Approved,Approved
+CHG9000057,Approval,Network Operations,Approval for CHG9000057,2026-03-05 20:20:46,,Approved,Approved
+CHG9000058,Approval,Application Support,Approval for CHG9000058,2026-03-09 04:03:39,,Approved,Approved
+CHG9000058,Approval,Change Advisory Board,Approval for CHG9000058,2026-03-08 11:03:39,,Approved,Approved
+CHG9000059,Approval,Application Support,Approval for CHG9000059,2026-03-11 08:15:33,,Approved,Approved
+CHG9000059,Approval,Change Advisory Board,Approval for CHG9000059,2026-03-11 08:15:33,,Approved,Approved
+CHG9000060,Approval,Network Operations,Approval for CHG9000060,2026-03-13 00:28:45,,Approved,Approved
+CHG9000061,Approval,Infrastructure,Approval for CHG9000061,2026-03-12 05:18:20,,Approved,Approved
+CHG9000061,Approval,Change Advisory Board,Approval for CHG9000061,2026-03-12 10:18:20,,Approved,Approved
+CHG9000062,Approval,Application Support,Approval for CHG9000062,2026-03-17 08:52:05,,Approved,Approved
+CHG9000062,Approval,Change Advisory Board,Approval for CHG9000062,2026-03-16 18:52:05,,Approved,Approved
+CHG9000063,Approval,ERP Support,Approval for CHG9000063,2026-03-18 10:23:58,,Rejected,Rejected
+CHG9000063,Approval,Change Advisory Board,Approval for CHG9000063,2026-03-18 18:23:58,,Rejected,Rejected
+CHG9000064,Approval,Database Administration,Approval for CHG9000064,2026-03-19 11:31:27,,Approved,Approved
+CHG9000064,Approval,Change Advisory Board,Approval for CHG9000064,2026-03-20 15:31:27,,Approved,Approved
+CHG9000065,Approval,End User Computing,Approval for CHG9000065,2026-03-23 08:16:31,,Approved,Approved
+CHG9000065,Approval,Change Advisory Board,Approval for CHG9000065,2026-03-23 14:16:31,,Approved,Approved
+CHG9000066,Approval,Application Support,Approval for CHG9000066,2026-03-23 14:39:31,,Approved,Approved
+CHG9000066,Approval,Change Advisory Board,Approval for CHG9000066,2026-03-24 19:39:31,,Approved,Approved
+CHG9000067,Approval,Infrastructure,Approval for CHG9000067,2026-03-24 22:54:07,,Approved,Approved
+CHG9000067,Approval,Change Advisory Board,Approval for CHG9000067,2026-03-26 05:54:07,,Approved,Approved
+CHG9000068,Approval,Database Administration,Approval for CHG9000068,2026-03-25 16:54:28,,Approved,Approved
+CHG9000068,Approval,Change Advisory Board,Approval for CHG9000068,2026-03-26 05:54:28,,Approved,Approved
+CHG9000069,Approval,Network Operations,Approval for CHG9000069,2026-03-27 00:21:56,,Approved,Approved
+CHG9000069,Approval,Change Advisory Board,Approval for CHG9000069,2026-03-27 04:21:56,,Approved,Approved
+CHG9000070,Approval,End User Computing,Approval for CHG9000070,2026-03-28 12:11:31,,Approved,Approved
+CHG9000070,Approval,Change Advisory Board,Approval for CHG9000070,2026-03-29 09:11:31,,Approved,Approved
+CHG9000071,Approval,Application Support,Approval for CHG9000071,2026-04-01 14:53:14,,Approved,Approved
+CHG9000072,Approval,Database Administration,Approval for CHG9000072,2026-04-01 13:52:27,,Approved,Approved
+CHG9000072,Approval,Change Advisory Board,Approval for CHG9000072,2026-04-01 21:52:27,,Approved,Approved
+CHG9000073,Approval,Network Operations,Approval for CHG9000073,2026-04-02 22:50:15,,Approved,Approved
+CHG9000073,Approval,Change Advisory Board,Approval for CHG9000073,2026-04-01 22:50:15,,Approved,Approved
+CHG9000074,Approval,Infrastructure,Approval for CHG9000074,2026-04-03 02:44:27,,Approved,Approved
+CHG9000075,Approval,Network Operations,Approval for CHG9000075,2026-04-06 11:46:30,,Approved,Approved
+CHG9000075,Approval,Change Advisory Board,Approval for CHG9000075,2026-04-07 14:46:30,,Approved,Approved
+CHG9000076,Approval,End User Computing,Approval for CHG9000076,2026-04-10 12:41:42,,Approved,Approved
+CHG9000077,Approval,Infrastructure,Approval for CHG9000077,2026-04-14 21:09:05,,Approved,Approved
+CHG9000078,Approval,Security Operations,Approval for CHG9000078,2026-04-16 22:50:00,,Approved,Approved
+CHG9000079,Approval,Network Operations,Approval for CHG9000079,2026-04-17 22:35:07,,Approved,Approved
+CHG9000080,Approval,Network Operations,Approval for CHG9000080,2026-04-20 11:35:55,,Approved,Approved
+CHG9000080,Approval,Change Advisory Board,Approval for CHG9000080,2026-04-20 10:35:55,,Approved,Approved
+CHG9000081,Approval,Security Operations,Approval for CHG9000081,2026-04-22 07:32:22,,Approved,Approved
+CHG9000081,Approval,Change Advisory Board,Approval for CHG9000081,2026-04-21 04:32:22,,Approved,Approved
+CHG9000082,Approval,End User Computing,Approval for CHG9000082,2026-04-21 17:48:47,,Approved,Approved
+CHG9000082,Approval,Change Advisory Board,Approval for CHG9000082,2026-04-21 15:48:47,,Approved,Approved
+CHG9000083,Approval,Infrastructure,Approval for CHG9000083,2026-04-22 09:14:31,,Approved,Approved
+CHG9000084,Approval,Infrastructure,Approval for CHG9000084,2026-04-24 19:16:10,,Approved,Approved
+CHG9000085,Approval,ERP Support,Approval for CHG9000085,2026-04-25 02:11:53,,Approved,Approved
+CHG9000085,Approval,Change Advisory Board,Approval for CHG9000085,2026-04-24 16:11:53,,Approved,Approved
+CHG9000086,Approval,Network Operations,Approval for CHG9000086,2026-04-30 02:57:05,,Approved,Approved
+CHG9000086,Approval,Change Advisory Board,Approval for CHG9000086,2026-04-29 12:57:05,,Approved,Approved
+CHG9000087,Approval,Application Support,Approval for CHG9000087,2026-05-01 05:02:11,,Approved,Approved
+CHG9000088,Approval,End User Computing,Approval for CHG9000088,2026-05-03 05:12:12,,Approved,Approved
+CHG9000089,Approval,Network Operations,Approval for CHG9000089,2026-05-05 02:33:12,,Rejected,Rejected
+CHG9000089,Approval,Change Advisory Board,Approval for CHG9000089,2026-05-05 22:33:12,,Rejected,Rejected
+CHG9000090,Approval,ERP Support,Approval for CHG9000090,2026-05-05 21:34:24,,Approved,Approved
+CHG9000090,Approval,Change Advisory Board,Approval for CHG9000090,2026-05-06 04:34:24,,Approved,Approved
+CHG9000091,Approval,End User Computing,Approval for CHG9000091,2026-05-09 05:08:29,,Approved,Approved
+CHG9000092,Approval,Security Operations,Approval for CHG9000092,2026-05-13 08:29:15,,Approved,Approved
+CHG9000092,Approval,Change Advisory Board,Approval for CHG9000092,2026-05-14 02:29:15,,Approved,Approved
+CHG9000093,Approval,Security Operations,Approval for CHG9000093,2026-05-14 09:14:59,,Approved,Approved
+CHG9000093,Approval,Change Advisory Board,Approval for CHG9000093,2026-05-12 17:14:59,,Approved,Approved
+CHG9000094,Approval,Infrastructure,Approval for CHG9000094,2026-05-15 02:34:27,,Approved,Approved
+CHG9000094,Approval,Change Advisory Board,Approval for CHG9000094,2026-05-14 07:34:27,,Approved,Approved
+CHG9000095,Approval,Application Support,Approval for CHG9000095,2026-05-16 16:35:01,,Approved,Approved
+CHG9000095,Approval,Change Advisory Board,Approval for CHG9000095,2026-05-17 09:35:01,,Approved,Approved
+CHG9000096,Approval,Network Operations,Approval for CHG9000096,2026-05-22 06:09:15,,Approved,Approved
+CHG9000096,Approval,Change Advisory Board,Approval for CHG9000096,2026-05-22 00:09:15,,Approved,Approved
+CHG9000097,Approval,Application Support,Approval for CHG9000097,2026-05-22 10:30:34,,Approved,Approved
+CHG9000097,Approval,Change Advisory Board,Approval for CHG9000097,2026-05-22 16:30:34,,Approved,Approved
+CHG9000098,Approval,Network Operations,Approval for CHG9000098,2026-05-23 21:56:43,,Approved,Approved
+CHG9000098,Approval,Change Advisory Board,Approval for CHG9000098,2026-05-22 14:56:43,,Approved,Approved
+CHG9000099,Approval,Network Operations,Approval for CHG9000099,2026-05-24 04:56:54,,Approved,Approved
+CHG9000099,Approval,Change Advisory Board,Approval for CHG9000099,2026-05-22 23:56:54,,Approved,Approved
+CHG9000100,Approval,Application Support,Approval for CHG9000100,2026-05-24 02:43:10,,Approved,Approved
+CHG9000100,Approval,Change Advisory Board,Approval for CHG9000100,2026-05-24 18:43:10,,Approved,Approved
+CHG9000101,Approval,Security Operations,Approval for CHG9000101,2026-06-02 03:02:25,,Approved,Approved
+CHG9000102,Approval,Infrastructure,Approval for CHG9000102,2026-06-02 07:00:20,,Approved,Approved
+CHG9000102,Approval,Change Advisory Board,Approval for CHG9000102,2026-06-01 10:00:20,,Approved,Approved
+CHG9000103,Approval,Network Operations,Approval for CHG9000103,2026-06-04 02:33:13,,Approved,Approved
+CHG9000104,Approval,Security Operations,Approval for CHG9000104,2026-06-06 04:47:34,,Rejected,Rejected
+CHG9000105,Approval,Application Support,Approval for CHG9000105,2026-06-10 20:11:19,,Approved,Approved
+CHG9000106,Approval,Application Support,Approval for CHG9000106,2026-06-16 20:50:01,,Approved,Approved
+CHG9000106,Approval,Change Advisory Board,Approval for CHG9000106,2026-06-16 13:50:01,,Approved,Approved
+CHG9000107,Approval,Infrastructure,Approval for CHG9000107,2026-06-19 11:13:30,,Approved,Approved
+CHG9000107,Approval,Change Advisory Board,Approval for CHG9000107,2026-06-18 19:13:30,,Approved,Approved
+CHG9000108,Approval,Infrastructure,Approval for CHG9000108,2026-06-21 05:33:58,,Approved,Approved
+CHG9000108,Approval,Change Advisory Board,Approval for CHG9000108,2026-06-20 02:33:58,,Approved,Approved
+CHG9000109,Approval,Network Operations,Approval for CHG9000109,2026-06-23 06:45:53,,Approved,Approved
+CHG9000110,Approval,ERP Support,Approval for CHG9000110,2026-06-23 23:50:00,,Approved,Approved
+CHG9000111,Approval,Security Operations,Approval for CHG9000111,2026-06-25 12:13:57,,Approved,Approved
+CHG9000111,Approval,Change Advisory Board,Approval for CHG9000111,2026-06-25 10:13:57,,Approved,Approved
+CHG9000112,Approval,Application Support,Approval for CHG9000112,2026-06-26 05:25:14,,Approved,Approved
+CHG9000113,Approval,Security Operations,Approval for CHG9000113,2026-06-29 20:51:00,,Approved,Approved
+CHG9000113,Approval,Change Advisory Board,Approval for CHG9000113,2026-07-01 10:51:00,,Approved,Approved
+CHG9000114,Approval,Security Operations,Approval for CHG9000114,2026-07-04 03:55:55,,Approved,Approved
+CHG9000114,Approval,Change Advisory Board,Approval for CHG9000114,2026-07-02 09:55:55,,Approved,Approved
+CHG9000115,Approval,Infrastructure,Approval for CHG9000115,2026-07-03 16:24:54,,Approved,Approved
+CHG9000115,Approval,Change Advisory Board,Approval for CHG9000115,2026-07-02 13:24:54,,Approved,Approved
+CHG9000116,Approval,End User Computing,Approval for CHG9000116,2026-07-03 12:29:48,,Approved,Approved
+CHG9000116,Approval,Change Advisory Board,Approval for CHG9000116,2026-07-03 10:29:48,,Approved,Approved
+CHG9000117,Approval,Network Operations,Approval for CHG9000117,2026-07-04 12:25:20,,Approved,Approved
+CHG9000118,Approval,Network Operations,Approval for CHG9000118,2026-07-16 10:45:54,,Approved,Approved
+CHG9000118,Approval,Change Advisory Board,Approval for CHG9000118,2026-07-16 02:45:54,,Approved,Approved
+CHG9000119,Approval,Application Support,Approval for CHG9000119,2026-07-15 14:05:52,,Approved,Approved
+CHG9000119,Approval,Change Advisory Board,Approval for CHG9000119,2026-07-15 16:05:52,,Approved,Approved
+CHG9000120,Approval,Infrastructure,Approval for CHG9000120,2026-07-16 03:47:59,,Rejected,Rejected
+CHG9000121,Approval,End User Computing,Approval for CHG9000121,2026-07-17 12:00:44,,Approved,Approved
+CHG9000121,Approval,Change Advisory Board,Approval for CHG9000121,2026-07-18 01:00:44,,Approved,Approved
+CHG9000122,Approval,Infrastructure,Approval for CHG9000122,2026-07-17 18:31:23,,Approved,Approved
+CHG9000122,Approval,Change Advisory Board,Approval for CHG9000122,2026-07-17 20:31:23,,Approved,Approved
+CHG9000123,Approval,Network Operations,Approval for CHG9000123,2026-07-19 00:04:50,,Approved,Approved
+CHG9000123,Approval,Change Advisory Board,Approval for CHG9000123,2026-07-18 20:04:50,,Approved,Approved
+CHG9000124,Approval,ERP Support,Approval for CHG9000124,2026-07-25 05:18:01,,Approved,Approved
+CHG9000125,Approval,Security Operations,Approval for CHG9000125,2026-07-24 01:07:31,,Approved,Approved
+CHG9000125,Approval,Change Advisory Board,Approval for CHG9000125,2026-07-24 09:07:31,,Approved,Approved
+CHG9000126,Approval,End User Computing,Approval for CHG9000126,2026-07-23 22:36:20,,Approved,Approved
+CHG9000126,Approval,Change Advisory Board,Approval for CHG9000126,2026-07-25 01:36:20,,Approved,Approved
+CHG9000127,Approval,End User Computing,Approval for CHG9000127,2026-07-25 05:30:06,,Approved,Approved
+CHG9000127,Approval,Change Advisory Board,Approval for CHG9000127,2026-07-25 08:30:06,,Approved,Approved
+CHG9000128,Approval,Network Operations,Approval for CHG9000128,2026-07-24 15:44:56,,Approved,Approved
+CHG9000128,Approval,Change Advisory Board,Approval for CHG9000128,2026-07-24 23:44:56,,Approved,Approved
+CHG9000129,Approval,End User Computing,Approval for CHG9000129,2026-07-24 12:21:27,,Approved,Approved
+CHG9000129,Approval,Change Advisory Board,Approval for CHG9000129,2026-07-24 02:21:27,,Approved,Approved
+CHG9000130,Approval,End User Computing,Approval for CHG9000130,2026-07-24 21:35:47,,Approved,Approved
+CHG9000130,Approval,Change Advisory Board,Approval for CHG9000130,2026-07-25 04:35:47,,Approved,Approved
+CHG9000131,Approval,Security Operations,Approval for CHG9000131,2026-07-25 10:15:18,,Approved,Approved
+CHG9000131,Approval,Change Advisory Board,Approval for CHG9000131,2026-07-26 09:15:18,,Approved,Approved
+CHG9000132,Approval,Infrastructure,Approval for CHG9000132,2026-07-29 00:24:01,,Approved,Approved
+CHG9000133,Approval,End User Computing,Approval for CHG9000133,2026-08-02 10:44:44,,Approved,Approved
+CHG9000134,Approval,Database Administration,Approval for CHG9000134,2026-08-04 10:21:00,,Approved,Approved
+CHG9000135,Approval,ERP Support,Approval for CHG9000135,2026-08-05 07:20:13,,Approved,Approved
+CHG9000136,Approval,Security Operations,Approval for CHG9000136,2026-08-11 22:58:59,,Approved,Approved
+CHG9000136,Approval,Change Advisory Board,Approval for CHG9000136,2026-08-11 02:58:59,,Approved,Approved
+CHG9000137,Approval,Network Operations,Approval for CHG9000137,2026-08-10 08:23:19,,Approved,Approved
+CHG9000137,Approval,Change Advisory Board,Approval for CHG9000137,2026-08-10 16:23:19,,Approved,Approved
+CHG9000138,Approval,End User Computing,Approval for CHG9000138,2026-08-19 07:47:15,,Approved,Approved
+CHG9000139,Approval,Application Support,Approval for CHG9000139,2026-08-22 08:55:10,,Approved,Approved
+CHG9000140,Approval,Application Support,Approval for CHG9000140,2026-08-22 11:38:07,,Approved,Approved
+CHG9000140,Approval,Change Advisory Board,Approval for CHG9000140,2026-08-22 00:38:07,,Approved,Approved
+CHG9000141,Approval,ERP Support,Approval for CHG9000141,2026-08-22 03:18:03,,Approved,Approved
+CHG9000142,Approval,ERP Support,Approval for CHG9000142,2026-08-24 00:10:49,,Approved,Approved
+CHG9000142,Approval,Change Advisory Board,Approval for CHG9000142,2026-08-23 06:10:49,,Approved,Approved
+CHG9000143,Approval,Network Operations,Approval for CHG9000143,2026-08-24 22:51:43,,Approved,Approved
+CHG9000143,Approval,Change Advisory Board,Approval for CHG9000143,2026-08-26 02:51:43,,Approved,Approved
+CHG9000144,Approval,Security Operations,Approval for CHG9000144,2026-08-26 09:58:12,,Approved,Approved
+CHG9000144,Approval,Change Advisory Board,Approval for CHG9000144,2026-08-27 01:58:12,,Approved,Approved
+CHG9000145,Approval,Infrastructure,Approval for CHG9000145,2026-08-27 17:09:33,,Approved,Approved
+CHG9000146,Approval,Application Support,Approval for CHG9000146,2026-09-04 16:57:02,,Approved,Approved
+CHG9000147,Approval,Infrastructure,Approval for CHG9000147,2026-09-04 16:52:42,,Approved,Approved
+CHG9000147,Approval,Change Advisory Board,Approval for CHG9000147,2026-09-04 18:52:42,,Approved,Approved
+CHG9000148,Approval,Network Operations,Approval for CHG9000148,2026-09-09 10:27:14,,Approved,Approved
+CHG9000148,Approval,Change Advisory Board,Approval for CHG9000148,2026-09-08 12:27:14,,Approved,Approved
+CHG9000149,Approval,Network Operations,Approval for CHG9000149,2026-09-11 03:26:49,,Approved,Approved
+CHG9000149,Approval,Change Advisory Board,Approval for CHG9000149,2026-09-11 03:26:49,,Approved,Approved
+CHG9000150,Approval,Application Support,Approval for CHG9000150,2026-09-11 00:52:10,,Approved,Approved
+CHG9000150,Approval,Change Advisory Board,Approval for CHG9000150,2026-09-11 04:52:10,,Approved,Approved
+CHG9000151,Approval,Infrastructure,Approval for CHG9000151,2026-09-13 09:32:05,,Approved,Approved
+CHG9000151,Approval,Change Advisory Board,Approval for CHG9000151,2026-09-11 13:32:05,,Approved,Approved
+CHG9000152,Approval,Infrastructure,Approval for CHG9000152,2026-09-14 12:22:20,,Approved,Approved
+CHG9000152,Approval,Change Advisory Board,Approval for CHG9000152,2026-09-15 00:22:20,,Approved,Approved
+CHG9000153,Approval,Application Support,Approval for CHG9000153,2026-09-16 03:48:47,,Approved,Approved
+CHG9000153,Approval,Change Advisory Board,Approval for CHG9000153,2026-09-17 10:48:47,,Approved,Approved
+CHG9000154,Approval,Infrastructure,Approval for CHG9000154,2026-09-16 17:15:03,,Approved,Approved
+CHG9000154,Approval,Change Advisory Board,Approval for CHG9000154,2026-09-17 00:15:03,,Approved,Approved
+CHG9000155,Approval,Application Support,Approval for CHG9000155,2026-09-17 09:20:09,,Approved,Approved
+CHG9000155,Approval,Change Advisory Board,Approval for CHG9000155,2026-09-18 02:20:09,,Approved,Approved
+CHG9000156,Approval,Network Operations,Approval for CHG9000156,2026-09-19 02:01:07,,Rejected,Rejected
+CHG9000157,Approval,Infrastructure,Approval for CHG9000157,2026-09-18 09:14:08,,Approved,Approved
+CHG9000157,Approval,Change Advisory Board,Approval for CHG9000157,2026-09-20 05:14:08,,Approved,Approved
+CHG9000158,Approval,ERP Support,Approval for CHG9000158,2026-09-21 19:56:49,,Approved,Approved
+CHG9000159,Approval,Network Operations,Approval for CHG9000159,2026-09-26 02:04:34,,Approved,Approved
+CHG9000160,Approval,Infrastructure,Approval for CHG9000160,2026-09-27 01:24:45,,Approved,Approved
+CHG9000160,Approval,Change Advisory Board,Approval for CHG9000160,2026-09-27 11:24:45,,Approved,Approved
+CHG9000161,Approval,End User Computing,Approval for CHG9000161,2026-09-30 22:54:34,,Approved,Approved
+CHG9000162,Approval,Network Operations,Approval for CHG9000162,2026-10-01 05:54:25,,Approved,Approved
+CHG9000163,Approval,End User Computing,Approval for CHG9000163,2026-10-02 21:06:15,,Approved,Approved
+CHG9000163,Approval,Change Advisory Board,Approval for CHG9000163,2026-10-03 07:06:15,,Approved,Approved
+CHG9000164,Approval,End User Computing,Approval for CHG9000164,2026-10-03 18:22:32,,Approved,Approved
+CHG9000164,Approval,Change Advisory Board,Approval for CHG9000164,2026-10-03 08:22:32,,Approved,Approved
+CHG9000165,Approval,ERP Support,Approval for CHG9000165,2026-10-07 13:17:32,,Approved,Approved
+CHG9000165,Approval,Change Advisory Board,Approval for CHG9000165,2026-10-06 11:17:32,,Approved,Approved
+CHG9000166,Approval,Security Operations,Approval for CHG9000166,2026-10-08 19:47:12,,Requested,Requested
+CHG9000167,Approval,Infrastructure,Approval for CHG9000167,2026-10-14 17:58:14,,Approved,Approved
+CHG9000167,Approval,Change Advisory Board,Approval for CHG9000167,2026-10-14 14:58:14,,Approved,Approved
+CHG9000169,Approval,Application Support,Approval for CHG9000169,2026-10-17 08:41:31,,Requested,Requested
+CHG9000169,Approval,Change Advisory Board,Approval for CHG9000169,2026-10-16 04:41:31,,Requested,Requested
+CHG9000170,Approval,Infrastructure,Approval for CHG9000170,2026-10-16 13:35:25,,Approved,Approved
+CHG9000170,Approval,Change Advisory Board,Approval for CHG9000170,2026-10-18 01:35:25,,Approved,Approved

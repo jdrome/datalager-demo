@@ -1,0 +1,173 @@
+# DataLager - local development stack
+#
+#   docker compose up -d db                      start the database
+#   docker compose run --rm --build ingest       load the CSVs from ./data into the database
+#   docker compose up -d api web                 start the API and the web app (http://localhost:5173)
+#   docker compose --profile admin up -d pgadmin optional: browse the database at http://localhost:5050
+#
+# Sample data for the AI assistant (see docs/AI.md): a second database of MADE-UP tickets.
+#   docker compose --profile demo up -d db_demo  start the sample database
+#   docker compose run --rm --build ingest_demo  load ./demo-data into it
+#
+# Settings come from .env (copy .env.example to .env first). .env is gitignored.
+
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    ports:
+      # Bound to this computer only, not the network.
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # SQL files here run once, the first time the database is created.
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build: ./apps/api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: ${POSTGRES_DB}
+      PGUSER: ${POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      COOKIE_SECURE: "false"      # set to "true" once served over HTTPS
+      ENABLE_API_DOCS: "true"     # the /api/docs page; off by default in production
+      MCP_ENABLED: ${MCP_ENABLED:-true}   # lets AI tools connect with an access token (docs/MCP.md)
+      # Microsoft sign-in (docs/SSO.md). Empty = button hidden.
+      MICROSOFT_TENANT_ID: ${MICROSOFT_TENANT_ID:-}
+      MICROSOFT_CLIENT_ID: ${MICROSOFT_CLIENT_ID:-}
+      MICROSOFT_CLIENT_SECRET: ${MICROSOFT_CLIENT_SECRET:-}
+      MICROSOFT_REDIRECT_URI: ${MICROSOFT_REDIRECT_URI:-}
+      # Scheduled reports by email (docs/REPORTS.md). Empty SMTP_HOST = nothing is sent, and the Reports page says so.
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USERNAME: ${SMTP_USERNAME:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      REPORT_EMAIL_DOMAINS: ${REPORT_EMAIL_DOMAINS:-}
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      # AI assistant (see docs/AI.md). Values come from .env.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      AI_ENABLED: ${AI_ENABLED:-true}
+      AI_MODEL: ${AI_MODEL:-claude-sonnet-5-5}
+      AI_SEND_TICKET_TEXT: ${AI_SEND_TICKET_TEXT:-true}
+      # The AI reads the made-up tickets in the separate db_demo database below. There is no setting for the real one.
+      DEMO_PGHOST: db_demo
+      DEMO_PGPORT: "5432"
+      DEMO_PGDATABASE: ${POSTGRES_DB}_demo
+      DEMO_PGUSER: ${POSTGRES_USER}
+      DEMO_PGPASSWORD: ${POSTGRES_PASSWORD}
+      WATCHFILES_FORCE_POLLING: "true"   # so code changes are noticed on Windows
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # Code is mounted so edits reload the API without rebuilding.
+      - ./apps/api/app:/app/app
+      # The Import page (admin) reuses the column mapping in apps/ingest/ingest.py, read-only.
+      - ./apps/ingest:/app/ingest_src:ro
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload", "--reload-dir", "/app/app"]
+
+  web:
+    image: node:22-alpine
+    restart: unless-stopped
+    working_dir: /app
+    depends_on:
+      - api
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:5173:5173"
+    volumes:
+      - ./apps/web:/app
+      # Installed packages live in a Docker volume, not in your project folder.
+      - web_node_modules:/app/node_modules
+    command: sh -c "npm install --no-audit --no-fund && npm run dev"
+
+  ingest:
+    build: ./apps/ingest
+    profiles: ["tools"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: "5432"
+      PGDATABASE: ${POSTGRES_DB}
+      PGUSER: ${POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      DATA_DIR: /data
+    volumes:
+      # Your own ServiceNow CSV exports (optional), read-only. They never leave this computer and are never committed.
+      - ./data:/data:ro
+
+  # ---- Sample data for the AI assistant. Holds only invented tickets, never real data. ----
+  db_demo:
+    image: postgres:17
+    profiles: ["demo", "tools-demo"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}_demo
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    ports:
+      - "127.0.0.1:${DEMO_DB_PORT:-5434}:5432"
+    volumes:
+      - pgdata_demo:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro     # same tables as the real database
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}_demo"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  ingest_demo:
+    build: ./apps/ingest
+    profiles: ["tools-demo"]
+    depends_on:
+      db_demo:
+        condition: service_healthy
+    environment:
+      PGHOST: db_demo
+      PGPORT: "5432"
+      PGDATABASE: ${POSTGRES_DB}_demo
+      PGUSER: ${POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      DATA_DIR: /data
+      INGEST_SAMPLE: "1"
+    volumes:
+      - ./demo-data:/data:ro
+
+  pgadmin:
+    image: dpage/pgadmin4
+    profiles: ["admin"]
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@example.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    ports:
+      - "127.0.0.1:5050:80"
+    depends_on:
+      - db
+
+volumes:
+  pgdata:
+  pgdata_demo:
+  web_node_modules:

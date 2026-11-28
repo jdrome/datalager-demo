@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+psycopg[binary,pool]>=3.2,<4
+PyJWT[crypto]>=2.8,<3
+argon2-cffi>=23.1,<26
+anthropic>=2.3,<3
+tzdata>=2024.1

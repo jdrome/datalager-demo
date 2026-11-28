@@ -1,0 +1,14 @@
+node_modules/
+servicenow.db
+dashboard.html
+.dev.vars
+data/*
+!data/README.md
+.env
+__pycache__/
+*.pyc
+dist/
+.DS_Store
+**/.DS_Store
+.pytest_cache/
+.venv/

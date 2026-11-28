@@ -1,0 +1,4 @@
+# Only needed to run the tests (not installed in the production image).
+-r requirements.txt
+pytest>=8,<10
+httpx>=0.27,<1
